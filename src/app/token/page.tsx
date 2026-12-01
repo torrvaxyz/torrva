@@ -20,7 +20,7 @@ export default function TokenPage() {
         <Frame className="mx-auto grid max-w-[900px] gap-6 px-6 py-10 sm:px-10" mid={false}>
           <div className="grid gap-4">
             <div className="flex items-center gap-4">
-              <img src="/brand/mark-tile.webp?v=eef2b313" alt={`${BRAND.symbol} token logo`} width={56} height={56} className="rounded-xl" data-testid="token-logo" />
+              <img src="/brand/mark-tile.webp?v=8702db7d" alt={`${BRAND.symbol} token logo`} width={56} height={56} className="rounded-xl" data-testid="token-logo" />
               <div>
                 <p className="m-0 font-medium">{BRAND.tokenName}</p>
                 <p className="muted m-0 text-[14px]">{BRAND.symbol}</p>
