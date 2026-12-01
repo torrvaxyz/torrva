@@ -14,6 +14,7 @@ import { useJson } from "@/lib/useJson";
 import type { LoggedTicket, LogView } from "@/lib/server/ticketlog";
 import { useWallet } from "@/components/wallet/WalletProvider";
 import { useWalletModal } from "@/components/wallet/WalletButton";
+import { TokenLogo } from "@/components/site/TokenLogo";
 
 /*
  * The public ticket log: every stamped ticket (from the contract's events, whole history) with its reference round, and the swap its
@@ -161,12 +162,15 @@ export function LogBoard() {
         return (
           <article key={t.id} id={`ticket-${t.id}`} className="ticket" data-testid="log-ticket">
             <div className="ticket-head">
-              <div className="min-w-0">
-                <span className="tv-label">Ticket #{t.id} · block {t.block.toLocaleString("en-US")}</span>
-                <h3 className="h3 mt-1">
-                  {money(usd)} into {m?.id ?? shortAddress(t.tokenOut)}
-                </h3>
-                <span className="faint text-[12px]">by {shortAddress(t.author)}</span>
+              <div className="flex min-w-0 items-start gap-3">
+                <TokenLogo symbol={m?.id} size={40} className="mt-0.5" />
+                <div className="min-w-0">
+                  <span className="tv-label">Ticket #{t.id} · block {t.block.toLocaleString("en-US")}</span>
+                  <h3 className="h3 mt-1">
+                    {money(usd)} into {m?.id ?? shortAddress(t.tokenOut)}
+                  </h3>
+                  <span className="faint text-[12px]">by {shortAddress(t.author)}</span>
+                </div>
               </div>
               <span className={`stamp ${Number(t.gapBps) > 0 ? "bad" : ""}`}>
                 <small>gap</small>
@@ -177,7 +181,12 @@ export function LogBoard() {
               <div className="li">
                 <span className="k">Quoted on chain</span>
                 <span className="lead-dots" />
-                <span className="v">{tokens(out, m?.id ?? "")}</span>
+                <span className="v">
+                  <span className="tsym">
+                    <TokenLogo symbol={m?.id} size={18} />
+                    {tokens(out, m?.id ?? "")}
+                  </span>
+                </span>
               </div>
               <div className="li">
                 <span className="k">Price per token (pool only)</span>

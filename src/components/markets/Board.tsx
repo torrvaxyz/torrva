@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { CHAIN, shortAddress } from "@/config/brand";
+import { TokenLogo } from "@/components/site/TokenLogo";
 import { e18ToNumber } from "@/lib/ticket/math";
 import { money, pct } from "@/lib/ticket/format";
 import { sessionOf } from "@/lib/ticket/session";
@@ -47,10 +48,15 @@ export function Board() {
               return (
                 <tr key={r.id} data-testid="board-row">
                   <td>
-                    <span className="font-medium">{r.id}</span> <span className="faint text-[12px]">{r.label}</span>
-                    <a className="faint num block text-[11px] hover:text-white" href={`${CHAIN.explorer}/address/${r.pool}`} target="_blank" rel="noreferrer">
-                      pool {shortAddress(r.pool)} · {r.fee / 10_000}%
-                    </a>
+                    <span className="tsym">
+                      <TokenLogo symbol={r.id} size={26} />
+                      <span>
+                        <span className="font-medium">{r.id}</span> <span className="faint text-[12px]">{r.label}</span>
+                        <a className="faint num block text-[11px] hover:text-white" href={`${CHAIN.explorer}/address/${r.pool}`} target="_blank" rel="noreferrer">
+                          pool {shortAddress(r.pool)} · {r.fee / 10_000}%
+                        </a>
+                      </span>
+                    </span>
                   </td>
                   <td className="r num">{money(ref)}</td>
                   <td className="text-[12px]">{ses ? <span className={ses.state === "live" ? "lime" : "faint"}>{ses.label}</span> : <span className="faint">{r.error ?? "—"}</span>}</td>

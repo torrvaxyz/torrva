@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { BRAND, CHAIN } from "@/config/brand";
+import { TokenLogo } from "@/components/site/TokenLogo";
 import { MARKETS } from "@/config/markets.generated";
 import { Frame } from "@/components/site/Frame";
 import { HeroTicket } from "@/components/home/HeroTicket";
@@ -130,6 +131,15 @@ export default function Home() {
             <p className="faint m-0 mt-5 text-[13px]">
               {MARKETS.length} stock tokens qualify today. <Link className="link" href="/method">Read the method</Link>
             </p>
+            <ul className="m-0 mt-3 flex flex-wrap gap-1.5 p-0" aria-label="Stock tokens with a quote ticket" data-testid="home-token-logos">
+              {MARKETS.map((m) => (
+                <li key={m.id} className="list-none">
+                  <Link href={`/ticket?t=${m.id}&usd=1000`} title={`${m.id} · ${m.label}`} aria-label={`${m.id} ticket`} className="block rounded-full transition-transform hover:-translate-y-0.5">
+                    <TokenLogo symbol={m.id} size={28} />
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
           <Pipeline />
         </Frame>

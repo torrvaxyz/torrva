@@ -5,6 +5,7 @@ import { CHAIN, shortAddress } from "@/config/brand";
 import { CONTRACTS, logLive } from "@/config/contracts";
 import { MARKETS } from "@/config/markets.generated";
 import { useJson } from "@/lib/useJson";
+import { TokenLogo } from "@/components/site/TokenLogo";
 import type { LogView } from "@/lib/server/ticketlog";
 
 /* The newest stamped tickets from TorrvaTicketLog, or a plain statement that it is not deployed yet. */
@@ -32,8 +33,11 @@ export function LatestLog() {
       </span>
       {data.tickets.slice(0, 4).map((t) => (
         <Link key={t.id} href={`/log#ticket-${t.id}`} className="flex items-center justify-between gap-3 rounded-xl border border-white/5 px-3 py-2 text-[13.5px] hover:border-[rgba(203,255,0,.3)]">
-          <span>
-            #{t.id} · ${(Number(t.amountIn) / 1e6).toLocaleString("en-US")} into {sym(t.tokenOut)}
+          <span className="tsym">
+            <TokenLogo symbol={MARKETS.find((m) => m.token === t.tokenOut)?.id} size={20} />
+            <span>
+              #{t.id} · ${(Number(t.amountIn) / 1e6).toLocaleString("en-US")} into {sym(t.tokenOut)}
+            </span>
           </span>
           <span className="num faint">{(Number(t.gapBps) / 100).toFixed(2)}%</span>
         </Link>

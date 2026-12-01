@@ -815,6 +815,123 @@ select.input {
   border-color: rgba(203, 255, 0, 0.35);
 }
 
+/* token logos (public/tokens, scripts/fetch-token-logos.mjs) */
+.tlogo {
+  display: inline-block;
+  flex: none;
+  border-radius: 999px;
+  object-fit: cover;
+  vertical-align: middle;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08);
+  background: #1a1d1e;
+}
+.tlogo-none {
+  display: inline-grid;
+  place-items: center;
+  color: #7d8484;
+}
+.tpair {
+  position: relative;
+  display: inline-block;
+  flex: none;
+  vertical-align: middle;
+}
+.tpair > * {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.tpair > .tpair-q {
+  left: auto;
+  right: 0;
+  box-shadow: 0 0 0 2px #16191a;
+}
+.amt-wrap {
+  position: relative;
+}
+.amt-wrap .tlogo {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+.amt-wrap .input {
+  padding-left: 46px;
+}
+.tsym {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+/* token picker (/ticket) */
+.tpick {
+  position: relative;
+}
+.tpick-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  padding-right: 40px;
+  background-image: linear-gradient(45deg, transparent 50%, #9aa0a0 50%), linear-gradient(135deg, #9aa0a0 50%, transparent 50%);
+  background-position:
+    calc(100% - 22px) 21px,
+    calc(100% - 17px) 21px;
+  background-size:
+    5px 5px,
+    5px 5px;
+  background-repeat: no-repeat;
+}
+.tpick-btn .lbl-t {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--muted);
+  font-size: 13px;
+}
+.tpick-list {
+  position: absolute;
+  z-index: 40;
+  left: 0;
+  right: 0;
+  top: calc(100% + 6px);
+  max-height: min(360px, 60vh);
+  overflow-y: auto;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  border-radius: 18px;
+  border: 1px solid var(--line-2);
+  background: #121516;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+}
+.tpick-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 40px;
+  padding: 4px 10px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.tpick-list li .lbl-t {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--muted);
+  font-size: 12.5px;
+}
+.tpick-list li[data-active="true"] {
+  background: rgba(203, 255, 0, 0.08);
+}
+.tpick-list li[aria-selected="true"] {
+  color: var(--lime);
+}
+
 /* pipeline steps (/ticket) */
 .pipe {
   display: grid;

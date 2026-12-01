@@ -1,0 +1,422 @@
+{
+  "generated": "2026-12-01T12:57:05.163Z",
+  "logos": {
+    "USO": {
+      "file": "/tokens/uso.webp",
+      "v": "360dfb10",
+      "source": "financialmodelingprep",
+      "plate": "light",
+      "luminance": 107,
+      "opaqueShare": 0.2,
+      "identity": {
+        "quoteName": "United States Oil Fund",
+        "nameMatches": true,
+        "quotePrice": 139.8,
+        "chainlinkReference": 139.92,
+        "priceGapPct": -0.09
+      }
+    },
+    "COIN": {
+      "file": "/tokens/coin.webp",
+      "v": "376eb275",
+      "source": "financialmodelingprep",
+      "plate": "dark",
+      "luminance": 141,
+      "opaqueShare": 0.77,
+      "identity": {
+        "quoteName": "Coinbase Global, Inc. Class A Common Stock",
+        "nameMatches": true,
+        "quotePrice": 112.18,
+        "chainlinkReference": 112.145,
+        "priceGapPct": 0.03
+      }
+    },
+    "TSLA": {
+      "file": "/tokens/tsla.webp",
+      "v": "d1b9e336",
+      "source": "financialmodelingprep",
+      "plate": "light",
+      "luminance": 76,
+      "opaqueShare": 0.25,
+      "identity": {
+        "quoteName": "Tesla, Inc. Common Stock",
+        "nameMatches": true,
+        "quotePrice": 415.4,
+        "chainlinkReference": 416.799999,
+        "priceGapPct": -0.34
+      }
+    },
+    "SPCX": {
+      "file": "/tokens/spcx.webp",
+      "v": "8ba216a5",
+      "source": "favicon:spacex.com",
+      "plate": "dark",
+      "luminance": 91,
+      "opaqueShare": 1,
+      "identity": {
+        "quoteName": "Space Exploration Technologies Corp. Class A Common Stock",
+        "nameMatches": true,
+        "quotePrice": 139,
+        "chainlinkReference": 139.4843,
+        "priceGapPct": -0.35
+      }
+    },
+    "NVDA": {
+      "file": "/tokens/nvda.webp",
+      "v": "86a654b5",
+      "source": "financialmodelingprep",
+      "plate": "dark",
+      "luminance": 159,
+      "opaqueShare": 0.57,
+      "identity": {
+        "quoteName": "NVIDIA Corporation Common Stock",
+        "nameMatches": true,
+        "quotePrice": 158.8521,
+        "chainlinkReference": 159.508548,
+        "priceGapPct": -0.41
+      }
+    },
+    "AMZN": {
+      "file": "/tokens/amzn.webp",
+      "v": "898c4580",
+      "source": "parqet",
+      "plate": "dark",
+      "luminance": 226,
+      "opaqueShare": 0.33,
+      "identity": {
+        "quoteName": "Amazon.com, Inc. Common Stock",
+        "nameMatches": true,
+        "quotePrice": 255.7375,
+        "chainlinkReference": 255.54,
+        "priceGapPct": 0.08
+      }
+    },
+    "CRCL": {
+      "file": "/tokens/crcl.webp",
+      "v": "bb668947",
+      "source": "financialmodelingprep",
+      "plate": "own",
+      "luminance": 216,
+      "opaqueShare": 1,
+      "identity": {
+        "quoteName": "Circle Internet Group, Inc. Class A Common Stock",
+        "nameMatches": true,
+        "quotePrice": 51.9,
+        "chainlinkReference": 51.73,
+        "priceGapPct": 0.33
+      }
+    },
+    "GME": {
+      "file": "/tokens/gme.webp",
+      "v": "497cc5f9",
+      "source": "financialmodelingprep",
+      "plate": "dark",
+      "luminance": 159,
+      "opaqueShare": 0.73,
+      "identity": {
+        "quoteName": "GameStop Corporation Common Stock",
+        "nameMatches": true,
+        "quotePrice": 25.38,
+        "chainlinkReference": 25.477019,
+        "priceGapPct": -0.38
+      }
+    },
+    "QQQ": {
+      "file": "/tokens/qqq.webp",
+      "v": "db5cc445",
+      "source": "financialmodelingprep",
+      "plate": "dark",
+      "luminance": 255,
+      "opaqueShare": 0.35,
+      "identity": {
+        "quoteName": "Invesco QQQ Trust, Series 1",
+        "nameMatches": true,
+        "quotePrice": 663.8,
+        "chainlinkReference": 664.090062,
+        "priceGapPct": -0.04
+      }
+    },
+    "META": {
+      "file": "/tokens/meta.webp",
+      "v": "f4a2fbc4",
+      "source": "financialmodelingprep",
+      "plate": "dark",
+      "luminance": 102,
+      "opaqueShare": 0.45,
+      "identity": {
+        "quoteName": "Meta Platforms, Inc. Class A Common Stock",
+        "nameMatches": true,
+        "quotePrice": 638.49,
+        "chainlinkReference": 637.353914,
+        "priceGapPct": 0.18
+      }
+    },
+    "AAPL": {
+      "file": "/tokens/aapl.webp",
+      "v": "d294034a",
+      "source": "parqet",
+      "plate": "dark",
+      "luminance": 255,
+      "opaqueShare": 0.63,
+      "identity": {
+        "quoteName": "Apple Inc. Common Stock",
+        "nameMatches": true,
+        "quotePrice": 351.6625,
+        "chainlinkReference": 353.505118,
+        "priceGapPct": -0.52
+      }
+    },
+    "MU": {
+      "file": "/tokens/mu.webp",
+      "v": "8ed61add",
+      "source": "financialmodelingprep",
+      "plate": "dark",
+      "luminance": 121,
+      "opaqueShare": 0.3,
+      "identity": {
+        "quoteName": "Micron Technology, Inc. Common Stock",
+        "nameMatches": true,
+        "quotePrice": 708.7088,
+        "chainlinkReference": 709.910213,
+        "priceGapPct": -0.17
+      }
+    },
+    "GOOGL": {
+      "file": "/tokens/googl.webp",
+      "v": "33d5875e",
+      "source": "financialmodelingprep",
+      "plate": "dark",
+      "luminance": 131,
+      "opaqueShare": 0.5,
+      "identity": {
+        "quoteName": "Alphabet Inc. Class A Common Stock",
+        "nameMatches": true,
+        "quotePrice": 296.09,
+        "chainlinkReference": 296.696525,
+        "priceGapPct": -0.2
+      }
+    },
+    "AMD": {
+      "file": "/tokens/amd.webp",
+      "v": "cad5d26f",
+      "source": "financialmodelingprep",
+      "plate": "dark",
+      "luminance": 129,
+      "opaqueShare": 0.61,
+      "identity": {
+        "quoteName": "Advanced Micro Devices, Inc. Common Stock",
+        "nameMatches": true,
+        "quotePrice": 441.1182,
+        "chainlinkReference": 441.33,
+        "priceGapPct": -0.05
+      }
+    },
+    "DELL": {
+      "file": "/tokens/dell.webp",
+      "v": "6fd365fc",
+      "source": "financialmodelingprep",
+      "plate": "dark",
+      "luminance": 99,
+      "opaqueShare": 0.47,
+      "identity": {
+        "quoteName": "Dell Technologies Inc. Class C Common Stock ",
+        "nameMatches": true,
+        "quotePrice": 339.22,
+        "chainlinkReference": 340.694135,
+        "priceGapPct": -0.43
+      }
+    },
+    "MSFT": {
+      "file": "/tokens/msft.webp",
+      "v": "a759d48f",
+      "source": "financialmodelingprep",
+      "plate": "dark",
+      "luminance": 148,
+      "opaqueShare": 0.9,
+      "identity": {
+        "quoteName": "Microsoft Corporation Common Stock",
+        "nameMatches": true,
+        "quotePrice": 485.3182,
+        "chainlinkReference": 487.184847,
+        "priceGapPct": -0.38
+      }
+    },
+    "SLV": {
+      "file": "/tokens/slv.webp",
+      "v": "ddd62597",
+      "source": "financialmodelingprep",
+      "plate": "own",
+      "luminance": 37,
+      "opaqueShare": 1,
+      "identity": {
+        "quoteName": "iShares Silver Trust",
+        "nameMatches": true,
+        "quotePrice": 39.9213,
+        "chainlinkReference": 39.954,
+        "priceGapPct": -0.08
+      }
+    },
+    "INTC": {
+      "file": "/tokens/intc.webp",
+      "v": "8f5a590e",
+      "source": "financialmodelingprep",
+      "plate": "light",
+      "luminance": 3,
+      "opaqueShare": 0.42,
+      "identity": {
+        "quoteName": "Intel Corporation Common Stock",
+        "nameMatches": true,
+        "quotePrice": 60.6613,
+        "chainlinkReference": 60.975,
+        "priceGapPct": -0.51
+      }
+    },
+    "MSTR": {
+      "file": "/tokens/mstr.webp",
+      "v": "74634197",
+      "source": "financialmodelingprep",
+      "plate": "dark",
+      "luminance": 129,
+      "opaqueShare": 0.78,
+      "identity": {
+        "quoteName": "Strategy Inc Common Stock Class A",
+        "nameMatches": true,
+        "quotePrice": 87,
+        "chainlinkReference": 87.085,
+        "priceGapPct": -0.1
+      }
+    },
+    "PLTR": {
+      "file": "/tokens/pltr.webp",
+      "v": "34834b98",
+      "source": "financialmodelingprep",
+      "plate": "light",
+      "luminance": 0,
+      "opaqueShare": 0.41,
+      "identity": {
+        "quoteName": "Palantir Technologies Inc. Class A Common Stock",
+        "nameMatches": true,
+        "quotePrice": 171.48,
+        "chainlinkReference": 171.4,
+        "priceGapPct": 0.05
+      }
+    },
+    "SPY": {
+      "file": "/tokens/spy.webp",
+      "v": "9126c3ec",
+      "source": "parqet",
+      "plate": "dark",
+      "luminance": 129,
+      "opaqueShare": 1,
+      "identity": {
+        "quoteName": "State Street SPDR S&P 500 ETF Trust",
+        "nameMatches": true,
+        "quotePrice": 736.76,
+        "chainlinkReference": 738.54664,
+        "priceGapPct": -0.24
+      }
+    },
+    "TSM": {
+      "file": "/tokens/tsm.webp",
+      "v": "a358d265",
+      "source": "financialmodelingprep",
+      "plate": "dark",
+      "luminance": 152,
+      "opaqueShare": 0.61,
+      "identity": {
+        "quoteName": "Taiwan Semiconductor Manufacturing Company Ltd.",
+        "nameMatches": true,
+        "quotePrice": 373.2,
+        "chainlinkReference": 374.67956,
+        "priceGapPct": -0.39
+      }
+    },
+    "SNDK": {
+      "file": "/tokens/sndk.webp",
+      "v": "bcf6ddb5",
+      "source": "financialmodelingprep",
+      "plate": "light",
+      "luminance": 52,
+      "opaqueShare": 0.59,
+      "identity": {
+        "quoteName": "Sandisk Corporation Common Stock",
+        "nameMatches": true,
+        "quotePrice": 91.3684,
+        "chainlinkReference": 733.2,
+        "priceGapPct": -87.54
+      }
+    },
+    "ASML": {
+      "file": "/tokens/asml.webp",
+      "v": "b57cf7fd",
+      "source": "financialmodelingprep",
+      "plate": "own",
+      "luminance": 142,
+      "opaqueShare": 1,
+      "identity": {
+        "quoteName": "ASML Holding N.V. New York Registry Shares",
+        "nameMatches": true,
+        "quotePrice": 1331.8932,
+        "chainlinkReference": 1334.88599,
+        "priceGapPct": -0.22
+      }
+    },
+    "BABA": {
+      "file": "/tokens/baba.webp",
+      "v": "2693abd9",
+      "source": "financialmodelingprep",
+      "plate": "dark",
+      "luminance": 119,
+      "opaqueShare": 0.33,
+      "identity": {
+        "quoteName": "Alibaba Group Holding Limited American Depositary Shares each representing eight Ordinary share",
+        "nameMatches": true,
+        "quotePrice": 88.92,
+        "chainlinkReference": 88.920853,
+        "priceGapPct": 0
+      }
+    },
+    "CRWV": {
+      "file": "/tokens/crwv.webp",
+      "v": "27fb5739",
+      "source": "financialmodelingprep",
+      "plate": "own",
+      "luminance": 137,
+      "opaqueShare": 1,
+      "identity": {
+        "quoteName": "CoreWeave, Inc. Class A Common Stock",
+        "nameMatches": true,
+        "quotePrice": 49.26,
+        "chainlinkReference": 49.19,
+        "priceGapPct": 0.14
+      }
+    },
+    "USDG": {
+      "file": "/tokens/usdg.webp",
+      "v": "749db7ad",
+      "source": "coingecko",
+      "plate": "dark",
+      "luminance": 115,
+      "opaqueShare": 0.79,
+      "identity": {
+        "coingeckoId": "global-dollar",
+        "name": "Global Dollar",
+        "symbol": "usdg"
+      }
+    },
+    "ETH": {
+      "file": "/tokens/eth.webp",
+      "v": "bc29e77e",
+      "source": "coingecko",
+      "plate": "dark",
+      "luminance": 114,
+      "opaqueShare": 0.47,
+      "identity": {
+        "coingeckoId": "ethereum",
+        "name": "Ethereum",
+        "symbol": "eth"
+      }
+    }
+  },
+  "missing": []
+}

@@ -16,6 +16,8 @@ import { useWallet } from "@/components/wallet/WalletProvider";
 import { useWalletModal } from "@/components/wallet/WalletButton";
 import { PriceBars, TicketView } from "@/components/ticket/TicketView";
 import { Frame } from "@/components/site/Frame";
+import { PairLogos, TokenLogo } from "@/components/site/TokenLogo";
+import { TokenPicker } from "@/components/ticket/TokenPicker";
 
 /*
  * The ticket counter: pick a stock token and a USD amount (or the order's labelled simulation), and print a quote ticket from
@@ -109,17 +111,14 @@ export function TicketCounter({ initial }: { initial: { t: string; usd: number; 
         >
           <div className="field">
             <label htmlFor="mk">Stock token on {CHAIN.name}</label>
-            <select id="mk" className="input" value={market} onChange={(e) => setMarket(e.target.value)} data-testid="market-select">
-              {MARKETS.map((m) => (
-                <option key={m.id} value={m.id}>
-                  {m.id} · {m.label}
-                </option>
-              ))}
-            </select>
+            <TokenPicker id="mk" value={market} onChange={setMarket} />
           </div>
           <div className="field">
             <label htmlFor="amt">You pay (USDG, counted as USD)</label>
-            <input id="amt" className="input num" inputMode="decimal" value={usd} onChange={(e) => setUsd(e.target.value.replace(/[^0-9.]/g, "").slice(0, 10))} data-testid="usd-input" />
+            <div className="amt-wrap">
+              <TokenLogo symbol="USDG" size={24} />
+              <input id="amt" className="input num" inputMode="decimal" value={usd} onChange={(e) => setUsd(e.target.value.replace(/[^0-9.]/g, "").slice(0, 10))} data-testid="usd-input" />
+            </div>
           </div>
           <button type="submit" className="btn btn-lime" disabled={busy} data-testid="print">
             {busy ? "Printing…" : "Print ticket"}
@@ -242,6 +241,7 @@ function PoolsTable({ t }: { t: Ticket }) {
             {t.pool ? (
               <tr>
                 <td>
+                  <PairLogos base={t.symbol} size={18} />{" "}
                   <a className="link num" href={`${CHAIN.explorer}/address/${t.pool.address}`} target="_blank" rel="noreferrer">
                     {shortAddress(t.pool.address)}
                   </a>{" "}
@@ -254,6 +254,7 @@ function PoolsTable({ t }: { t: Ticket }) {
             {t.otherPools.map((p) => (
               <tr key={p.address}>
                 <td>
+                  <PairLogos base={t.symbol} size={18} />{" "}
                   <a className="link num" href={`${CHAIN.explorer}/address/${p.address}`} target="_blank" rel="noreferrer">
                     {shortAddress(p.address)}
                   </a>

@@ -1,6 +1,7 @@
 import { CHAIN, shortAddress } from "@/config/brand";
 import { clock, gapWords, money, pct, tokens, usdSize } from "@/lib/ticket/format";
 import type { Ticket } from "@/lib/ticket/ticket";
+import { TokenLogo } from "@/components/site/TokenLogo";
 
 /*
  * The printed quote ticket. Server-safe (no hooks), so a ticket also renders without JavaScript. Rows carry .pr so they type in
@@ -69,9 +70,12 @@ export function TicketView({ t, compact = false, printKey }: { t: Ticket; compac
     return (
       <div className="ticket" data-testid="ticket" data-kind={t.kind}>
         <div className="ticket-head">
-          <div>
-            <span className="tv-label">Quote ticket · {t.symbol}</span>
-            <h3 className="h3 mt-1">{usdSize(t.sizeUsd)} into {t.symbol}</h3>
+          <div className="flex min-w-0 items-start gap-3">
+            <TokenLogo symbol={t.symbol} size={40} className="mt-0.5" />
+            <div className="min-w-0">
+              <span className="tv-label">Quote ticket · {t.symbol}</span>
+              <h3 className="h3 mt-1">{usdSize(t.sizeUsd)} into {t.symbol}</h3>
+            </div>
           </div>
           <span className="stamp bad">
             <b>NO QUOTE</b>
@@ -97,22 +101,25 @@ export function TicketView({ t, compact = false, printKey }: { t: Ticket; compac
   return (
     <div className="ticket" data-testid="ticket" data-kind={t.kind} data-print key={printKey}>
       <div className="ticket-head">
-        <div className="min-w-0">
-          <span className="tv-label">Quote ticket · {sim ? "simulation" : `${t.symbol} · ${t.label}`}</span>
-          <h3 className="h3 mt-1">
-            {money(t.sizeUsd)} into {sim ? "a sample stock token" : t.symbol}
-          </h3>
-          <div className="mt-2 flex flex-wrap gap-1.5">
-            {sim ? (
-              <span className="badge warn" data-testid="sim-badge">
-                Simulation · sample data, not a market
-              </span>
-            ) : (
-              <span className="badge lime" data-testid="live-badge">
-                <span className="live-dot" /> Read on chain{t.block ? ` at block ${t.block.toLocaleString("en-US")}` : ""}
-              </span>
-            )}
-            {t.partial ? <span className="badge red">The pool cannot fill the whole size</span> : null}
+        <div className="flex min-w-0 items-start gap-3">
+          <TokenLogo symbol={sim ? null : t.symbol} size={40} className="mt-0.5" />
+          <div className="min-w-0">
+            <span className="tv-label">Quote ticket · {sim ? "simulation" : `${t.symbol} · ${t.label}`}</span>
+            <h3 className="h3 mt-1">
+              {money(t.sizeUsd)} into {sim ? "a sample stock token" : t.symbol}
+            </h3>
+            <div className="mt-2 flex flex-wrap gap-1.5">
+              {sim ? (
+                <span className="badge warn" data-testid="sim-badge">
+                  Simulation · sample data, not a market
+                </span>
+              ) : (
+                <span className="badge lime" data-testid="live-badge">
+                  <span className="live-dot" /> Read on chain{t.block ? ` at block ${t.block.toLocaleString("en-US")}` : ""}
+                </span>
+              )}
+              {t.partial ? <span className="badge red">The pool cannot fill the whole size</span> : null}
+            </div>
           </div>
         </div>
         <span className={`stamp ${tone === "pos" ? "bad" : ""}`} data-testid="ticket-stamp">
@@ -122,16 +129,16 @@ export function TicketView({ t, compact = false, printKey }: { t: Ticket; compac
         </span>
       </div>
       <div className="ticket-body">
-        <Row k="You pay" v={`${money(t.sizeUsd)} USDG`} sub={sim ? "Sample amount from the example." : `1 USDG counted as $1${t.usdgUsd ? ` (USDG / USD feed: ${t.usdgUsd.toFixed(4)})` : ""}.`} testid="row-pay" />
+        <Row k="You pay" v={<span className="tsym"><TokenLogo symbol="USDG" size={18} />{`${money(t.sizeUsd)} USDG`}</span>} sub={sim ? "Sample amount from the example." : `1 USDG counted as $1${t.usdgUsd ? ` (USDG / USD feed: ${t.usdgUsd.toFixed(4)})` : ""}.`} testid="row-pay" />
         <Row
           k="Tokens received"
-          v={tokens(t.tokensOut, sym)}
+          v={<span className="tsym"><TokenLogo symbol={sim ? null : t.symbol} size={18} />{tokens(t.tokensOut, sym)}</span>}
           sub={sim ? "Sample quote: 10 tokens for $1,000." : t.pool ? `Uniswap v3 pool ${shortAddress(t.pool.address)}, pool fee ${t.pool.feePct} included. Estimate for this block.` : null}
           testid="row-out"
         />
         <Row
           k="Network fee"
-          v={sim ? "not in the example" : money(t.networkFee.usd)}
+          v={sim ? "not in the example" : <span className="tsym"><TokenLogo symbol="ETH" size={18} />{money(t.networkFee.usd)}</span>}
           sub={
             sim
               ? "The example leaves the network fee out."
