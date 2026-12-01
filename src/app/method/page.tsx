@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { CHAIN } from "@/config/brand";
+import { CONTRACTS, lensLive, logLive } from "@/config/contracts";
 import { ETH_USD_FEED, NODE_INTERFACE, ROUTER_OVERHEAD_GAS, UNISWAP_V3_FACTORY, USDG, USDG_USD_FEED } from "@/config/dex";
 import { MARKETS, MARKETS_RESOLVED_AT } from "@/config/markets.generated";
 import { Frame } from "@/components/site/Frame";
@@ -38,8 +39,21 @@ export default function MethodPage() {
             TorrvaQuoteLens takes a pool, the token you pay with, up to eight sizes and the feed. It first checks that the Uniswap v3 factory (<A a={UNISWAP_V3_FACTORY} />)
             reports this pool for its own tokens and fee. For each size it calls the pool&apos;s swap; when the pool asks to be paid, the lens answers by reverting with the
             amounts, which ends the swap and undoes every transfer. So the amount out is the pool&apos;s own arithmetic at that block, including its fee and the price
-            impact of your size, and nothing is ever moved. While the lens is not deployed, the site places its compiled code at a throwaway address for each eth_call
-            (a state override); the answer is the same.
+            impact of your size, and nothing is ever moved.{" "}
+            {lensLive() ? (
+              <>
+                The site calls the deployed TorrvaQuoteLens at <A a={CONTRACTS.lens} />
+                {logLive() ? (
+                  <>
+                    {" "}
+                    and stamps tickets into TorrvaTicketLog at <A a={CONTRACTS.log} />
+                  </>
+                ) : null}
+                . Anyone can check both against this source with <code>npm run verify-deployment</code>.
+              </>
+            ) : (
+              "While the lens is not deployed, the site places its compiled code at a throwaway address for each eth_call (a state override); the answer is the same."
+            )}
           </p>
           <h2 className="h3">3. The formulas</h2>
           <div className="code">

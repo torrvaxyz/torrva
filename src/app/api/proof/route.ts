@@ -52,7 +52,7 @@ export async function GET(request: Request) {
       site: BRAND.url,
       chain: { name: CHAIN.name, expectedChainId: CHAIN.id, chainIdFromRpc: chainId, latestBlock: latest, explorer: CHAIN.explorer },
       contracts: {
-        [CONTRACT_NAMES.lens]: entry(lensLive(), CONTRACTS.lens, { hasCode: lensCode, howTheSiteRunsIt: lensLive() ? "eth_call to the deployed address" : "eth_call with its compiled runtime code placed at a throwaway address (state override)" }),
+        [CONTRACT_NAMES.lens]: entry(lensLive(), CONTRACTS.lens, { hasCode: lensCode, deployBlock: CONTRACTS.lensBlock || null, deployTx: CONTRACTS.lensTx || null, howTheSiteRunsIt: lensLive() ? "eth_call to the deployed address" : "eth_call with its compiled runtime code placed at a throwaway address (state override)" }),
         [CONTRACT_NAMES.log]: entry(logLive(), CONTRACTS.log, { hasCode: logCode, deployBlock: CONTRACTS.block || null, deployTx: CONTRACTS.logTx || null, eventsExplorer: logLive() ? `${CHAIN.explorer}/address/${CONTRACTS.log}?tab=logs` : null }),
       },
       events,

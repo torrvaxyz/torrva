@@ -1,4 +1,4 @@
-/* Main navigation. /deploy is an owner tool on localhost only and is never listed. */
+/* Main navigation. */
 export const NAV = [
   { href: "/ticket", label: "Ticket" },
   { href: "/markets", label: "Markets" },
