@@ -21,8 +21,8 @@ const SLUG = "torrva";
 /** Shown upper case everywhere. The only place the ticker is written. */
 const TICKER = "TORRVA";
 const DOMAIN = "torrva.xyz";
-/** X account of the project. The order gave only "https://x.com/" (no handle yet), so it is empty and every X link stays hidden. */
-const X_HANDLE = "";
+/** X account of the project (handle without "@"). An empty value hides every X link. */
+const X_HANDLE = "torrvaxyz";
 
 export const BRAND = {
   name: NAME,
@@ -42,8 +42,8 @@ export const BRAND = {
   x: `https://x.com/${X_HANDLE}`,
   hasX: X_HANDLE.length > 0,
   xHandle: X_HANDLE ? `@${X_HANDLE}` : "",
-  // Public source repository: none yet, so the link stays hidden.
-  github: "https://github.com/",
+  /** Public source repository. */
+  github: "https://github.com/torrvaxyz/torrva",
   ca: CA,
   /** Fallback for security reports when GitHub private reporting is off. The mailbox exists once the owner sets up mail on the domain. */
   securityEmail: `security@${DOMAIN}`,
