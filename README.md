@@ -104,7 +104,7 @@ The site offers to add it when you connect.
 
 ## Token
 
-$TORRVA is the community token of Torrva on Robinhood Chain. Contract address: not published yet (TBA); launchpad TBA. It has no promised value. Token features (Concept, not built: watch tickets, more API quotes, more venues per ticket); everything above works without the token.
+$TORRVA is the community token of Torrva on Robinhood Chain. Contract address: `0xf4a1b27bd01cfe98eb843b9f168c55306278e6b6` ([explorer](https://robinhoodchain.blockscout.com/token/0xf4a1b27bd01cfe98eb843b9f168c55306278e6b6)), also on https://torrva.xyz/token; launchpad Pons. It has no promised value. Token features (Concept, not built: watch tickets, more API quotes, more venues per ticket); everything above works without the token.
 
 ## Deploy your own
 
