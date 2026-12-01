@@ -102,7 +102,7 @@ function Attach({ t }: { t: LoggedTicket }) {
         <button type="button" className="btn btn-pale btn-sm" onClick={check}>
           Read receipt
         </button>
-        <button type="button" className="btn btn-mint btn-sm" disabled={amount === null || busy} onClick={attach}>
+        <button type="button" className="btn btn-lime btn-sm" disabled={amount === null || busy} onClick={attach}>
           {busy ? "Waiting…" : "Attach"}
         </button>
       </div>

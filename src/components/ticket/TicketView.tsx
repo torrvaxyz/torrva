@@ -108,7 +108,7 @@ export function TicketView({ t, compact = false, printKey }: { t: Ticket; compac
                 Simulation · sample data, not a market
               </span>
             ) : (
-              <span className="badge mint" data-testid="live-badge">
+              <span className="badge lime" data-testid="live-badge">
                 <span className="live-dot" /> Read on chain{t.block ? ` at block ${t.block.toLocaleString("en-US")}` : ""}
               </span>
             )}
@@ -147,7 +147,7 @@ export function TicketView({ t, compact = false, printKey }: { t: Ticket; compac
           sub={
             t.reference ? (
               <>
-                <span className={t.reference.session.state === "live" || t.reference.session.state === "always" ? "mint" : ""} data-testid="ref-session">
+                <span className={t.reference.session.state === "live" || t.reference.session.state === "always" ? "lime" : ""} data-testid="ref-session">
                   {t.reference.session.label}
                 </span>
                 {sim ? "" : ` · ${t.reference.description} · round ${t.reference.roundId.length > 8 ? `…${t.reference.roundId.slice(-6)}` : t.reference.roundId} · ${clock(t.reference.updatedAt)}`}
@@ -183,7 +183,7 @@ export function TicketView({ t, compact = false, printKey }: { t: Ticket; compac
               Lens: {t.lens.mode === "deployed" ? "TorrvaQuoteLens" : "TorrvaQuoteLens code by state override (not deployed yet)"}
             </span>
             {t.l2Block ? <span>L2 block {t.l2Block.toLocaleString("en-US")}</span> : null}
-            <span data-testid="cross-check" className={t.crossCheck.ok ? "mint" : "tv-warn"}>
+            <span data-testid="cross-check" className={t.crossCheck.ok ? "lime" : "tv-warn"}>
               {t.crossCheck.ok ? `Math matches the lens (${t.crossCheck.checked} values checked in this browser)` : `Math check: ${t.crossCheck.mismatches.length} mismatch(es)`}
             </span>
             {t.pool ? (

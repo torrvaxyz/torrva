@@ -33,7 +33,7 @@ export default function TokenPage() {
               {BRAND.name} never sends direct messages first.
             </p>
             <div className="flex flex-wrap gap-3">
-              <a className="btn btn-mint" href={buyUrl()} target="_blank" rel="noreferrer">
+              <a className="btn btn-lime" href={buyUrl()} target="_blank" rel="noreferrer">
                 {TOKEN.isLive ? "Open on the launchpad" : "At launch"}
               </a>
               {chart ? (

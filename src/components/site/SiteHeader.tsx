@@ -8,7 +8,7 @@ import { Wordmark } from "@/components/site/Mark";
 import { CloseIcon, MenuIcon } from "@/components/site/Icons";
 import { NavWallet } from "@/components/wallet/WalletButton";
 
-/* Floating capsule navigation (reference: centred pill nav with the mint "launch" pill). */
+/* Floating capsule navigation (reference: centred pill nav with the lime "launch" pill). */
 export function SiteHeader() {
   const path = usePathname();
   // The menu closes on navigation: it remembers the path it was opened on.
@@ -30,7 +30,7 @@ export function SiteHeader() {
         </div>
         <div className="flex min-w-0 shrink-0 items-center gap-2">
           <NavWallet label="Connect" />
-          <Link href="/ticket" className="btn btn-mint btn-sm hidden sm:inline-flex" data-testid="nav-open-ticket">
+          <Link href="/ticket" className="btn btn-lime btn-sm hidden sm:inline-flex" data-testid="nav-open-ticket">
             Print a ticket
           </Link>
         </div>
@@ -45,7 +45,7 @@ export function SiteHeader() {
               {n.label}
             </Link>
           ))}
-          <Link href="/ticket" className="btn btn-mint btn-sm mt-2">
+          <Link href="/ticket" className="btn btn-lime btn-sm mt-2">
             Print a ticket
           </Link>
         </div>

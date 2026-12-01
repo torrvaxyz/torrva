@@ -60,7 +60,7 @@ price on screen              = the pool's mid price from slot0 (what a price boa
           <h2 className="h3">4. The reference time</h2>
           <p className="muted m-0">
             Most stock feeds on {CHAIN.name} are tagged 24/5: they publish from Sunday 20:00 to Friday 20:00 New York time. Inside that window a round up to an hour old is
-            shown as <span className="mint">Live round</span>, an older one as Older round (the feed publishes on a price move or a heartbeat). Outside the window the
+            shown as <span className="lime">Live round</span>, an older one as Older round (the feed publishes on a price move or a heartbeat). Outside the window the
             ticket says Last close: the price is the last one of the session, not a live one. Where Chainlink also runs a 24/7 feed for the stock, it is shown as a second
             line. Exchange holidays are not detected; the round&apos;s age tells you.
           </p>

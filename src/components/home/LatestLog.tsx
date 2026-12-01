@@ -31,7 +31,7 @@ export function LatestLog() {
         </a>
       </span>
       {data.tickets.slice(0, 4).map((t) => (
-        <Link key={t.id} href={`/log#ticket-${t.id}`} className="flex items-center justify-between gap-3 rounded-xl border border-white/5 px-3 py-2 text-[13.5px] hover:border-[rgba(148,253,227,.3)]">
+        <Link key={t.id} href={`/log#ticket-${t.id}`} className="flex items-center justify-between gap-3 rounded-xl border border-white/5 px-3 py-2 text-[13.5px] hover:border-[rgba(203,255,0,.3)]">
           <span>
             #{t.id} · ${(Number(t.amountIn) / 1e6).toLocaleString("en-US")} into {sym(t.tokenOut)}
           </span>

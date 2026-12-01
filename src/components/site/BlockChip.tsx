@@ -3,7 +3,7 @@
 import { useChain } from "@/components/site/useChain";
 import { CHAIN } from "@/config/brand";
 
-/** Live head block of Robinhood Chain (from /api/chain); flashes mint on each new block. */
+/** Live head block of Robinhood Chain (from /api/chain); flashes lime on each new block. */
 export function BlockChip() {
   const { data } = useChain();
   return (

@@ -53,7 +53,7 @@ export function Board() {
                     </a>
                   </td>
                   <td className="r num">{money(ref)}</td>
-                  <td className="text-[12px]">{ses ? <span className={ses.state === "live" ? "mint" : "faint"}>{ses.label}</span> : <span className="faint">{r.error ?? "—"}</span>}</td>
+                  <td className="text-[12px]">{ses ? <span className={ses.state === "live" ? "lime" : "faint"}>{ses.label}</span> : <span className="faint">{r.error ?? "—"}</span>}</td>
                   <td className="r num">{money(spot)}</td>
                   <td className={`r num ${sgap !== null && sgap > 0 ? "pos" : "neg"}`}>{pct(sgap)}</td>
                   <td className="r num">{money(eff)}</td>

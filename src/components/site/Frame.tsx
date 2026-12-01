@@ -1,4 +1,4 @@
-/* Circuit frame (the reference's thin box with dots at the corners and mid-edges, mint glints running along the top). */
+/* Circuit frame (the reference's thin box with dots at the corners and mid-edges, lime glints running along the top). */
 export function Frame({ children, className = "", mid = true, glint = true, testid }: { children: React.ReactNode; className?: string; mid?: boolean; glint?: boolean; testid?: string }) {
   return (
     <div className={`frame ${className}`} data-frame data-testid={testid}>

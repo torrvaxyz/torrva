@@ -29,7 +29,7 @@ export default function ApiDocs() {
           {ROUTES.map((r) => (
             <div key={r.p} className="grid gap-2 border-b border-[var(--line)] px-6 py-5 last:border-b-0 sm:grid-cols-[minmax(0,360px)_minmax(0,1fr)] sm:px-10">
               <span className="num break-all text-[13px]">
-                <span className="mint">{r.m}</span> {r.p}
+                <span className="lime">{r.m}</span> {r.p}
               </span>
               <span className="muted text-[14px]">{r.d}</span>
             </div>

@@ -8,7 +8,7 @@ export default function NotFound() {
         <span className="tag">404</span>
         <h1 className="h2 mt-6">No ticket at this address.</h1>
         <p className="lead mx-auto mt-4 max-w-md">The page you asked for does not exist. A quote ticket does.</p>
-        <Link href="/ticket" className="btn btn-mint mt-8">
+        <Link href="/ticket" className="btn btn-lime mt-8">
           Print a ticket
         </Link>
       </Frame>

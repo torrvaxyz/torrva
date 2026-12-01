@@ -52,7 +52,7 @@ export function DeployPanel() {
                   Switch to {CHAIN.name}
                 </button>
               ) : (
-                <button type="button" className="btn btn-mint btn-sm w-fit" disabled={busy !== null || Boolean(out[n])} onClick={() => deploy(n)} data-testid={`deploy-${n}`}>
+                <button type="button" className="btn btn-lime btn-sm w-fit" disabled={busy !== null || Boolean(out[n])} onClick={() => deploy(n)} data-testid={`deploy-${n}`}>
                   {busy === n ? "Waiting for the receipt…" : out[n] ? `Deployed at ${out[n].address}` : `Deploy ${n}`}
                 </button>
               )}

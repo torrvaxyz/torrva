@@ -10,13 +10,13 @@ function Block({ x, y, h, label, active, i }: { x: number; y: number; h: number;
   const top = `${x},${y - h - H} ${x + W},${y - h} ${x},${y - h + H} ${x - W},${y - h}`;
   const left = `${x - W},${y - h} ${x},${y - h + H} ${x},${y + H} ${x - W},${y}`;
   const right = `${x + W},${y - h} ${x},${y - h + H} ${x},${y + H} ${x + W},${y}`;
-  const fill = active ? "#94fde3" : "#2f5a52";
+  const fill = active ? "#cbff00" : "#4a5520";
   return (
     <g className="blk" style={{ ["--i" as string]: String(i) }}>
-      <polygon points={left} fill={active ? "#6fe3c8" : "#24453f"} opacity={active ? 1 : 0.9} />
-      <polygon points={right} fill={active ? "#4fc9ad" : "#1c3833"} opacity={active ? 1 : 0.9} />
+      <polygon points={left} fill={active ? "#a8d600" : "#3a4219"} opacity={active ? 1 : 0.9} />
+      <polygon points={right} fill={active ? "#86ad00" : "#2d3314"} opacity={active ? 1 : 0.9} />
       <polygon points={top} fill={fill} opacity={active ? 1 : 0.85} />
-      <text x={x - W / 2 - 2} y={y - h / 2 + 10} fontSize="10" fill={active ? "#07140f" : "#cfe9e2"} transform={`rotate(-90 ${x - W / 2 - 2} ${y - h / 2 + 10})`} fontFamily="var(--font-mono)">
+      <text x={x - W / 2 - 2} y={y - h / 2 + 10} fontSize="10" fill={active ? "#0b0e00" : "#e6edcc"} transform={`rotate(-90 ${x - W / 2 - 2} ${y - h / 2 + 10})`} fontFamily="var(--font-mono)">
         {label}
       </text>
     </g>
@@ -28,14 +28,14 @@ export function Pipeline() {
     <svg viewBox="0 0 520 360" className="h-auto w-full" role="img" aria-label="Chainlink round, Uniswap v3 pools, gas, the lens, then the ticket" data-blocks>
       <defs>
         <linearGradient id="plat" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor="#1b2b28" />
-          <stop offset="1" stopColor="#121a19" />
+          <stop offset="0" stopColor="#24291a" />
+          <stop offset="1" stopColor="#171a11" />
         </linearGradient>
       </defs>
-      <polygon points="260,110 470,215 260,320 50,215" fill="url(#plat)" stroke="rgba(148,253,227,.18)" />
-      <polygon points="50,215 260,320 260,340 50,235" fill="#0f1716" />
-      <polygon points="470,215 260,320 260,340 470,235" fill="#0c1312" />
-      <text x="118" y="262" fontSize="10" fill="#5f7c76" transform="rotate(27 118 262)" fontFamily="var(--font-mono)">
+      <polygon points="260,110 470,215 260,320 50,215" fill="url(#plat)" stroke="rgba(203,255,0,.18)" />
+      <polygon points="50,215 260,320 260,340 50,235" fill="#13160d" />
+      <polygon points="470,215 260,320 260,340 470,235" fill="#101209" />
+      <text x="118" y="262" fontSize="10" fill="#77805a" transform="rotate(27 118 262)" fontFamily="var(--font-mono)">
         Robinhood Chain · one block
       </text>
       <Block x={215} y={182} h={110} label="Pools" i={1} />

@@ -121,7 +121,7 @@ export function TicketCounter({ initial }: { initial: { t: string; usd: number; 
             <label htmlFor="amt">You pay (USDG, counted as USD)</label>
             <input id="amt" className="input num" inputMode="decimal" value={usd} onChange={(e) => setUsd(e.target.value.replace(/[^0-9.]/g, "").slice(0, 10))} data-testid="usd-input" />
           </div>
-          <button type="submit" className="btn btn-mint" disabled={busy} data-testid="print">
+          <button type="submit" className="btn btn-lime" disabled={busy} data-testid="print">
             {busy ? "Printing…" : "Print ticket"}
           </button>
           <div className="flex flex-wrap items-center gap-3 lg:col-span-3">
@@ -211,7 +211,7 @@ function Ladder({ t }: { t: Ticket }) {
               </span>
             </div>
             <span className="track block h-1.5 overflow-hidden rounded-full bg-white/5">
-              <span className="block h-full rounded-full" style={{ width: `${Math.max(3, (Math.abs(r.gapPct ?? 0) / maxGap) * 100)}%`, background: r.gapPct !== null && r.gapPct > 0 ? "linear-gradient(90deg,#5a2a33,#f0506e)" : "linear-gradient(90deg,#1f5a4d,#94fde3)", transition: "width .6s cubic-bezier(.2,.7,.2,1)" }} />
+              <span className="block h-full rounded-full" style={{ width: `${Math.max(3, (Math.abs(r.gapPct ?? 0) / maxGap) * 100)}%`, background: r.gapPct !== null && r.gapPct > 0 ? "linear-gradient(90deg,#5a2a33,#f0506e)" : "linear-gradient(90deg,#4d6100,#cbff00)", transition: "width .6s cubic-bezier(.2,.7,.2,1)" }} />
             </span>
             {r.partial ? <span className="tv-warn text-[12px]">The pool could not fill this whole size.</span> : null}
           </div>
@@ -245,7 +245,7 @@ function PoolsTable({ t }: { t: Ticket }) {
                   <a className="link num" href={`${CHAIN.explorer}/address/${t.pool.address}`} target="_blank" rel="noreferrer">
                     {shortAddress(t.pool.address)}
                   </a>{" "}
-                  <span className="badge mint">used</span>
+                  <span className="badge lime">used</span>
                 </td>
                 <td className="num">{t.pool.feePct}</td>
                 <td className="r num">{tokens(t.tokensOut, t.symbol)}</td>
@@ -354,7 +354,7 @@ function StampPanel({ t, q }: { t: Ticket; q: QuoteResponse | null }) {
             Switch to {CHAIN.name}
           </button>
         ) : (
-          <button type="button" className="btn btn-mint btn-sm" disabled={busy} onClick={stamp} data-testid="stamp-go">
+          <button type="button" className="btn btn-lime btn-sm" disabled={busy} onClick={stamp} data-testid="stamp-go">
             {busy ? "Waiting for the receipt…" : "Stamp ticket"}
           </button>
         )}
@@ -381,12 +381,12 @@ function StampPanel({ t, q }: { t: Ticket; q: QuoteResponse | null }) {
       {dry ? (
         <div className="grid gap-2 text-[13px]" data-testid="dry-result">
           <span>
-            <span className="badge mint">dry run</span> {dry.deployed ? `TorrvaTicketLog ${shortAddress(dry.to)}` : "TorrvaTicketLog code by state override (not deployed yet)"} at block{" "}
+            <span className="badge lime">dry run</span> {dry.deployed ? `TorrvaTicketLog ${shortAddress(dry.to)}` : "TorrvaTicketLog code by state override (not deployed yet)"} at block{" "}
             {Number(dry.block).toLocaleString("en-US")}, from {shortAddress(dry.from)}
           </span>
           <span data-testid="dry-verdict">
             {dry.reasons === "0" ? (
-              <span className="mint">checkStamp = 0: stamp() would succeed{dry.stampReturns ? ` and return ticket #${dry.stampReturns}` : ""}.</span>
+              <span className="lime">checkStamp = 0: stamp() would succeed{dry.stampReturns ? ` and return ticket #${dry.stampReturns}` : ""}.</span>
             ) : (
               <span className="tv-warn">checkStamp = {dry.reasons}: {dry.reasonTexts.join("; ")}.</span>
             )}
